@@ -1,6 +1,8 @@
-import { describe, it, expect } from '@jest/globals';
+import { describe, expect, it, vi } from 'vitest';
 import request from 'supertest';
 import { app } from '../index';
+
+vi.mock('../db');
 
 describe('Express App', () => {
   it('should return Hello, World! on GET /', async () => {
