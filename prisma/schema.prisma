@@ -17,3 +17,11 @@ model message {
   content   String
   createdAt DateTime @default(now())
 }
+
+model arthmetics {
+  id        Int   @id @default(autoincrement())
+  num1      Int
+  num2      Int
+  operator  String
+  result    Int
+}
